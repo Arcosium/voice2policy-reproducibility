@@ -1,0 +1,5 @@
+﻿wave,survey_year,n_households,notice_rate_pct,apply_given_notice_pct,apply_without_notice_pct,receipt_given_apply_pct
+14,2021,8798,4.4,87.12,0.124,94.92
+15,2022,8784,4.71,79.04,0.125,97.52
+16,2023,8741,4.42,82.5,0.122,96.09
+17,2024,8743,3.01,90.49,0.091,95.93

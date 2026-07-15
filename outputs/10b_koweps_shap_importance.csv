@@ -1,0 +1,19 @@
+﻿feature,mean_abs_shap,mean_shap_signed,feature_kr
+age,0.4873,0.0331,가구주 연령
+log_income,0.4288,0.0371,경상소득(로그)
+econ_self,0.3164,0.0834,자영업
+h_reg5,0.296,0.0367,권역
+hhsize,0.2882,0.1316,가구원수
+work_capable,0.2547,0.0269,근로능력 정도
+health,0.2511,0.0268,건강상태
+econ_public,0.2167,0.0414,공공·자활일자리
+disabled,0.2079,0.016,장애
+year,0.1294,0.0052,연도
+log_debt,0.1209,0.018,총부채(로그)
+educ,0.1178,0.0136,교육수준
+female,0.1138,-0.0114,여성 가구주
+econ_wage,0.0478,-0.0008,임금근로
+econ_unemp,0.0143,0.0005,실업
+utility_cut,1e-04,0.0,단전·단수 경험
+delinq,0.0,0.0,대출 연체 경험
+living_loan,0.0,0.0,생계 목적 대출 경험

@@ -1,0 +1,3 @@
+﻿model,n_obs,or_self_employed,p_self_employed,or_log_consumption,p_log_consumption
+기본(소비 미통제),12193,0.137,0.0,,
+소비 통제(+총생활비 로그),12193,0.1418,0.0,0.0997,0.0

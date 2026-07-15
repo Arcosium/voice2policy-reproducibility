@@ -1,0 +1,2 @@
+﻿analysis,spearman_rho_access_vs_cgi,p_value,note
+D-1 대체(기술적 연관),-0.395,0.117,개소연월 50곳 자체 구축 완료(kinfa_center_opening_dates.utf8.csv) — 결과변수(지역별 이용실적) 회신 대기로 시차 DiD는 후속 수행. 본 값은 기술적 연관이며 인과 주장 아님

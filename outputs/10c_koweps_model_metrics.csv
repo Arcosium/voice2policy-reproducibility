@@ -1,0 +1,2 @@
+﻿model,cv,auc,threshold,recall,precision,n_obs,base_rate_nonreceipt,receipt_rate_unweighted,receipt_rate_weighted
+XGBoost(미수급 예측),5-fold stratified,0.8409,0.5567,0.8999,0.8437,12193,0.7295,0.2705,0.319
